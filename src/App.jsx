@@ -24,7 +24,7 @@ const SKILLS = [
   },
   {
     title: "Backend",
-    desc: "Python (Flask/Django), SQL",
+    desc: "Python node.js, Python e SQL",
     icons: [
       { src: "imgs/sql.png", alt: "SQL" },
       { src: "imgs/flask-removebg-preview.png", alt: "Flask" },
@@ -44,9 +44,9 @@ const PROJECTS = [
   },
   {
     img: "imgs/1 (2).png",
-    title: "Radar Tech",
-    desc: "Este é um projeto que encontra as melhores ofertas de hardware e eletrônicos no mercado livre, possui integração direta com a API da plataforma.",
-    code: "https://github.com/DevSamuelJ/SmartStock",
+    title: "Radar Tech de Ofertas",
+    desc: "Este é um projeto que encontra as melhores ofertas de hardware e eletrônicos no mercado livre, a partir de um sistema de scraping via navegador",
+    code: "https://github.com/lobomalone2/Radar-ofertas-tech.git",
     live: "#",
   },
   {
@@ -58,48 +58,7 @@ const PROJECTS = [
   },
 ];
 
-const FREELANCES = [
-  {
-    img: "imgs/freela-lp.png",
-    title: "Landing Page - Consultoria",
-    desc: "Desenvolvimento de página de alta conversão para consultoria financeira, focada em captura de leads via WhatsApp.",
-    client: "Confiance Capital",
-    live: "#",
-    code: "#",
-  },
-  {
-    img: "imgs/freela-inst.png",
-    title: "Site Institucional - Escritório Advocacia",
-    desc: "Site responsivo com blog integrado e sistema de agendamento de consultas para escritório de direito civil.",
-    client: "Silva & Associados",
-    live: "#",
-    code: "#",
-  },
-  {
-    img: "imgs/freela-ebook.png",
-    title: "Página de Captura - E-book Fitness",
-    desc: "Criação de página focada em download de material rico com integração direta ao Mailchimp para automação.",
-    client: "FitLife Academy",
-    live: "#",
-    code: "#",
-  },
-  {
-    img: "imgs/freela-bio.png",
-    title: "Bio Link Customizado - Influencer",
-    desc: "Página personalizada de links para redes sociais, com rastreio de cliques e design otimizado para mobile.",
-    client: "Mariana Souza",
-    live: "#",
-    code: "#",
-  },
-  {
-    img: "imgs/freela-local.png",
-    title: "Página Única - Hamburgueria Artesanal",
-    desc: "Landing page para delivery local com cardápio digital interativo e integração com API do WhatsApp.",
-    client: "Burger House",
-    live: "#",
-    code: "#",
-  },
-];
+
 
 const CERTIFICATES = [
   {
@@ -385,9 +344,8 @@ function Intro() {
             Sou estudante de Análise e Desenvolvimento de Sistemas e, paralelamente, foco meus
             estudos no desenvolvimento web full-stack. Minha paixão é construir soluções completas,
             combinando tecnologias de front-end (como React, JavaScript, HTML e CSS) com habilidades
-            de back-end (usando Python e SQL). Meu objetivo principal é participar de projetos que me
-            desafiem e agreguem conhecimento prático, permitindo-me crescer e ganhar experiência real
-            na área.
+            de back-end (usando Python, Node.js e SQL). Meu objetivo principal é participar de projetos que me
+            desafiem e agreguem conhecimento prático.
           </p>
         </div>
       </div>
@@ -456,42 +414,16 @@ function Projetos() {
   );
 }
 
-function Freelances() {
-  return (
-    <section id="freelance" className="content-section">
-      <h2>Freelances Realizados</h2>
-      <p style={{ marginBottom: 30 }}>
-        Projetos desenvolvidos para clientes reais, focados em conversão e presença digital.
-      </p>
-      <div className="projects-grid">
-        {FREELANCES.map((f) => (
-          <ProjectCard key={f.title} {...f} />
-        ))}
-      </div>
-    </section>
-  );
-}
+
 
 function Curriculo() {
   return (
     <section id="curriculo" className="content-section">
       <h2>Meu Currículo</h2>
       <p style={{ marginBottom: 30 }}>
-        Visualize meu currículo completo abaixo ou clique no botão para baixar.
+        Clique no botão abaixo para baixar meu currículo em formato PDF.
       </p>
-      <div className="curriculo-container">
-        <iframe
-          src="doc/Currículo - Lucas Lobo.pdf"
-          title="Currículo Lucas Lobo"
-          className="curriculo-iframe"
-        >
-          Seu navegador não suporta a visualização de PDFs.{" "}
-          <a href="doc/Lucas Lobo.pdf" target="_blank" rel="noopener noreferrer">
-            Clique aqui para baixar o PDF
-          </a>
-          .
-        </iframe>
-      </div>
+      
       <a
         href="doc/Lucas Lobo.pdf"
         className="download-button"
@@ -558,8 +490,7 @@ export default function App() {
       <main>
         <Intro />
         <Habilidades />
-        <Projetos />
-        <Freelances />
+        <Projetos />    
         <Curriculo />
         <Certificados />
         <Contato />
