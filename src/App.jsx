@@ -8,7 +8,7 @@ const NAV_LINKS = [
   { href: "#curriculo", label: "Currículo" },
   { href: "#certificados", label: "Certificados" },
   { href: "#contato", label: "Contato" },
-  { href: "#freelance", label: "Freelances" },
+
 ];
 
 const SKILLS = [
@@ -16,41 +16,41 @@ const SKILLS = [
     title: "Frontend",
     desc: "HTML5, CSS3, JavaScript (ES6+), React",
     icons: [
-      { src: "imgs/HTML.png", alt: "HTML5" },
-      { src: "imgs/CSS.png", alt: "CSS3" },
-      { src: "imgs/JavaScript-Logo.png", alt: "JavaScript" },
-      { src: "imgs/react-removebg-preview.png", alt: "React" },
+      { src: "/imgs/HTML.png", alt: "HTML5" },
+      { src: "/imgs/CSS.png", alt: "CSS3" },
+      { src: "/imgs/JavaScript-Logo.png", alt: "JavaScript" },
+      { src: "/imgs/react-removebg-preview.png", alt: "React" },
     ],
   },
   {
     title: "Backend",
     desc: "Python node.js, Python e SQL",
     icons: [
-      { src: "imgs/sql.png", alt: "SQL" },
-      { src: "imgs/flask-removebg-preview.png", alt: "Flask" },
-      { src: "imgs/django.png", alt: "Django" },
-      { src: "imgs/py.png", alt: "Python" },
+      { src: "/imgs/sql.png", alt: "SQL" },
+      { src: "/imgs/flask-removebg-preview.png", alt: "Flask" },
+      { src: "/imgs/django.png", alt: "Django" },
+      { src: "/imgs/py.png", alt: "Python" },
     ],
   },
 ];
 
 const PROJECTS = [
   {
-    img: "imgs/2.png",
+    img: "/imgs/2.png",
     title: "Kanary Lite (em andamento)",
     desc: "Projeto para gerenciador de tarefas, este é um projeto completo onde estou criando todas as funcionalidades do app no front end e no lado do backend.",
     code: "",
     live: "https://lobomalone2.github.io/Kanary-Lite/",
   },
   {
-    img: "imgs/1 (2).png",
+    img: "/imgs/1 (2).png",
     title: "Radar Tech de Ofertas",
     desc: "Este é um projeto que encontra as melhores ofertas de hardware e eletrônicos no mercado livre, a partir de um sistema de scraping via navegador",
     code: "https://github.com/lobomalone2/Radar-ofertas-tech.git",
     live: "#",
   },
   {
-    img: "imgs/3.png",
+    img: "/imgs/3.png",
     title: "Análise de Ações (em andamento)",
     desc: "Este projeto tem como objetivo trazer relatórios e gráficos detalhados do histórico de variação de preços das principais ações vigentes no mercado.",
     code: "#",
@@ -296,6 +296,7 @@ const css = `
 /* ---- COMPONENTS ---- */
 
 function Navbar() {
+
   const [open, setOpen] = useState(false);
 
   const handleLinkClick = () => setOpen(false);
