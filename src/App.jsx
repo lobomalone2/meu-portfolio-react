@@ -2,6 +2,7 @@
 import { useState, useEffect, useRef } from "react";
 
 const NAV_LINKS = [
+
   { href: "#intro", label: "Início" },
   { href: "#habilidades", label: "Habilidades" },
   { href: "#projetos", label: "Projetos" },
@@ -27,8 +28,7 @@ const SKILLS = [
     desc: "Python node.js, Python e SQL",
     icons: [
       { src: "/imgs/sql.png", alt: "SQL" },
-      { src: "/imgs/flask-removebg-preview.png", alt: "Flask" },
-      { src: "/imgs/django.png", alt: "Django" },
+      { src: "/imgs/node.jpeg", alt: "Node" },
       { src: "/imgs/py.png", alt: "Python" },
     ],
   },
@@ -36,25 +36,25 @@ const SKILLS = [
 
 const PROJECTS = [
   {
-    img: "/imgs/2.png",
+    img: "/imgs/kanary.png",
     title: "Kanary Lite (em andamento)",
     desc: "Projeto para gerenciador de tarefas, este é um projeto completo onde estou criando todas as funcionalidades do app no front end e no lado do backend.",
-    code: "",
-    live: "https://lobomalone2.github.io/Kanary-Lite/",
+    code: "https://github.com/lobomalone2/Kanary-Lite.git",
+    live: "https://kanarylite.vercel.app/"
   },
   {
-    img: "/imgs/1 (2).png",
+    img: "/imgs/radar.png",
     title: "Radar Tech de Ofertas",
-    desc: "Este é um projeto que encontra as melhores ofertas de hardware e eletrônicos no mercado livre, a partir de um sistema de scraping via navegador",
+    desc: "Este é um projeto que encontra as melhores ofertas de hardware e eletrônicos no mercado livre, a partir de um sistema de scraping via navegador.",
     code: "https://github.com/lobomalone2/Radar-ofertas-tech.git",
-    live: "#",
+    live: "https://radar-ofertas-tech.vercel.app/",
   },
   {
-    img: "/imgs/3.png",
-    title: "Análise de Ações (em andamento)",
-    desc: "Este projeto tem como objetivo trazer relatórios e gráficos detalhados do histórico de variação de preços das principais ações vigentes no mercado.",
-    code: "#",
-    live: "#",
+    img: "/imgs/rick.png",
+    title: "Rick and Morty API",
+    desc: "Este projeto foi criado para explorar todas as formas de consumir a API do Rick and Morty.",
+    code: "https://github.com/lobomalone2/RickandMorty.git",
+    live: "https://rickandmorty-one-kappa.vercel.app/",
   },
 ];
 
@@ -467,17 +467,48 @@ function Contato() {
           marginRight: "auto",
         }}
       >
-        Clique no botão abaixo para me enviar uma mensagem direta no WhatsApp. Ficarei feliz em
-        conversar!
+        Sinta-se à vontade para se conectar comigo através de qualquer um dos canais abaixo.
       </p>
-      <a
-        href="https://wa.me/5511999998888"
-        className="whatsapp-button"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Chamar no WhatsApp
-      </a>
+
+      <div style={{ display: "flex", flexDirection: "column", gap: "15px", alignItems: "center" }}>
+        
+        {/* E-MAIL */}
+        <p>
+          <strong>E-mail: </strong> 
+          <a href="lucaslobolone@gmail.com">lucaslobolone@gmail.com</a>
+        </p>
+
+        {/* TELEFONE */}
+        <p>
+          <strong>Telefone: </strong> 
+          <a href="tel:+5531983001080">(31) 98300-1080</a>
+        </p>
+
+        {/* LINKEDIN */}
+        <p>
+          <strong>LinkedIn: </strong> 
+          <a 
+            href="https://www.linkedin.com/in/lucas-lobo-24655a366/ "
+            target="_blank" 
+            rel="noopener noreferrer"
+          >
+            linkedin.com/in/lucas-lobo-24655a366/ 
+          </a>
+        </p>
+
+        {/* GITHUB */}
+        <p>
+          <strong>GitHub: </strong> 
+          <a 
+            href="https://github.com/lobomalone2" 
+            target="_blank" 
+            rel="noopener noreferrer"
+          >
+            github.com/lobomalone2
+          </a>
+        </p>
+
+      </div>
     </section>
   );
 }
