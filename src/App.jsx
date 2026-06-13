@@ -426,7 +426,7 @@ function Curriculo() {
       </p>
       
       <a
-        href="doc/Lucas Lobo.pdf"
+        href="doc/Currículo - Lucas Lobo.pdf"
         className="download-button"
         download="Curriculo_Lucas_Lobo.pdf"
       >
