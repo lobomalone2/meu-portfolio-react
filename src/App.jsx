@@ -44,7 +44,7 @@ const PROJECTS = [
   {
     img: "/imgs/radar.png",
     title: "Radar Tech de Ofertas",
-    desc: "Este é um projeto que renderiza as melhores ofertas de hardware e eletrônicos no mercado livre. No backend foi utilizado um sistema de scrapping para fazer essa varredura.",
+    desc: "Este é um projeto que renderiza as melhores ofertas de hardware e eletrônicos no mercado livre. No backend foi utilizado um sistema de scrapping para fazer essa varredura + servidor localhost que retorna a api com os dados gerados",
     code: "https://github.com/lobomalone2/Radar-ofertas-tech.git",
     live: "https://radarofertastech.app.br",
   },
