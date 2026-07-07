@@ -36,16 +36,15 @@ const SKILLS = [
 
 const PROJECTS = [
   {
-    img: "/imgs/kanary.png",
-    title: "Kanary Lite (em andamento)",
-    desc: "Projeto para gerenciador de tarefas, este é um projeto completo onde estou criando todas as funcionalidades do app no front end e no lado do backend.",
-    code: "https://github.com/lobomalone2/Kanary-Lite.git",
-    live: "https://kanarylite.vercel.app/"
+    img: "/imgs/bot.jpeg",
+    title: "Bot de disparo de ofertas do mercado livre!",
+    desc: "Projeto de disparo de ofertas do mercado livre em grupos do whatsapp web",
+    code: "https://github.com/lobomalone2/botwhatsappoffers.git",
   },
   {
     img: "/imgs/radar.png",
     title: "Radar Tech de Ofertas",
-    desc: "Este é um projeto que encontra as melhores ofertas de hardware e eletrônicos no mercado livre, a partir de um sistema de scraping via navegador.",
+    desc: "Este é um projeto que renderiza as melhores ofertas de hardware e eletrônicos no mercado livre. No backend foi utilizado um sistema de scrapping para fazer essa varredura.",
     code: "https://github.com/lobomalone2/Radar-ofertas-tech.git",
     live: "https://radar-ofertas-tech.vercel.app/",
   },
